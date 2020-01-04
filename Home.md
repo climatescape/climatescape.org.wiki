@@ -1,1 +1,1 @@
-[Content Guidelines: Organizations](content-guidelines-organizations)
+[Content Guidelines: Organizations](Content-Guidelines:-Organizations)
