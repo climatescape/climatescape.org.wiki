@@ -6,7 +6,7 @@ We use the following guidelines when reviewing submissions to our database of Or
     * **Website** is the official primary domain of the org, and links to the root url not a subpage
     * **About** is a few sentences which describe the mission or main product/service the organization provides. Can usually be sourced from the org's website "About" page
     * **Sector** is a single sector which the organization best belongs to
-    * **Tags** match up to three related topics. Try to use tags which already exist, use best judgement when adding new tags
-    * **Drawdown Solutions** select zero or more applicable solutions from Project Drawdown
+    * **Tags** (optional) match up to three related topics. Try to use tags which already exist, use best judgement when adding new tags
+    * **Drawdown Solutions** (optional) select zero or more applicable solutions from Project Drawdown
 
 In case of any questions, please open a new Issue to discuss with the team.
