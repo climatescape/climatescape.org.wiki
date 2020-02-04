@@ -1,1 +1,0 @@
-[[Content Guidelines: Organizations]]
